@@ -17,7 +17,8 @@
     <br>
     <br>
         <a href="https://arxiv.org/pdf/2506.09995"><img src='https://img.shields.io/badge/arXiv-PlayerOne-red' alt='Paper PDF'></a>
-        <a href='https://playerone-hku.github.io/'><img src='https://img.shields.io/badge/Project_Page-PlayerOne-blue' alt='Project Page'></a>
+        <a href='https://yuanpengtu.github.io/playerone/'><img src='https://img.shields.io/badge/Project_Page-PlayerOne-blue' alt='Project Page'></a>
+        <img src='https://img.shields.io/badge/NeurIPS_2025-Oral-purple' alt='NeurIPS 2025 Oral'>
         <!-- <a href='https://mp.weixin.qq.com/s/vDR4kPLqnCUwfPiBNKKV9A'><img src='https://badges.aleen42.com/src/wechat.svg'></a> -->
         <!-- <a href='https://huggingface.co/Shuaishuai0219/Animate-X'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Model-yellow'></a> -->
     <br>
@@ -37,6 +38,8 @@ This repository is the official implementation of paper "PlayerOne: Egocentric W
 
 
 ## &#x1F4CC; Updates
+* [2026.12.17] 🔥 The [project page](https://yuanpengtu.github.io/playerone/) has moved to https://yuanpengtu.github.io/playerone/.
+* [2025.9] 🔥 PlayerOne is accepted by **NeurIPS 2025** as an **Oral** presentation.
 * [2025.6.12] 🔥 Our [paper](https://arxiv.org/pdf/2506.09995) is in public on arxiv.
 
 
@@ -146,10 +149,10 @@ This repository is released under the Apache-2.0 license as found in the [LICENS
 ## &#x1F4DA; Citation
 If you find this codebase useful for your research, please use the following entry.
 ```BibTeX
-@article{tu2025PlayerOne,
+@inproceedings{tu2025playerone,
 title={PlayerOne: Egocentric World Simulator},
 author={Tu, Yuanpeng and Luo, Hao and Chen, Xi and Bai, Xiang and Wang, Fan and Zhao, Hengshuang},
-journal={arXiv preprint},
+booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
 year={2025}}
         
 
